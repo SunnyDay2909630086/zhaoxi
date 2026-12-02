@@ -1,0 +1,28 @@
+{
+  "name": "zhaoxi_admin",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.8.4",
+    "echarts": "^5.5.1",
+    "element-plus": "^2.7.3",
+    "pnpm": "^9.1.1",
+    "sass": "^1.77.1",
+    "vue": "^3.4.21",
+    "vue-router": "^4.0.13",
+    "vuex": "^4.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.2.2",
+    "vite": "^5.4.14",
+    "vue-tsc": "^2.0.6"
+  }
+}
